@@ -2,16 +2,16 @@
 
 ![Version](https://img.shields.io/badge/Version-V2.6.0-d97706?style=flat-square)
 ![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit)-1d4ed8?style=flat-square)
-![Privacy](https://img.shields.io/badge/Data-100%25%20Local%20SQLite-15803d?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-475569?style=flat-square)
+![Privacy](https://img.shields.io/badge/Data-100%25%20Local%20Storage-15803d?style=flat-square)
+![Edition](https://img.shields.io/badge/Edition-Freeware%20(个人免费版)-7c3aed?style=flat-square)
 
 **纯本地单机运行 · 零云端上传 · 大字护眼易读 · 本外币全品类资产统一管理**  
 开发者：**`woaixizao`**
 
-`moneyX` 是一款专为普通家庭设计的 Windows 绿色免安装存款与理财记账桌面软件。所有账目数据 100% 存储在您自己电脑本地，全程采用 `Decimal` 定点十进制精算（零浮点误差），兼顾长辈大字关怀体验与严谨的家庭资产核算。
+`moneyX` 是一款专为普通家庭设计的 Windows 绿色免安装存款与理财记账桌面软件。所有账目数据 100% 存储在您自己电脑本地，全程采用定点十进制精算（零浮点误差），兼顾长辈大字关怀体验与严谨的家庭资产核算。
 
 > [!TIP]
-> **普通用户快速下载**：请点击页面右侧的 **[Releases（发行版）](../../releases/latest)**，下载 **`moneyX_V2.6.0_win64.zip`**，解压后双击 `moneyX.exe` 即可直接使用（免安装、零测试数据）。
+> **软件下载**：请点击页面右侧的 **[Releases（发行版）](../../releases/latest)**，下载 **`moneyX_V2.6.0_win64.zip`**，解压后双击 `moneyX.exe` 即可直接使用（绿色免安装、零测试数据）。
 
 ---
 
@@ -25,7 +25,7 @@
 | **到期回款与提醒** | 存入日 + 存期自动算到期日；提供 **未来 12 个月回款日历**、到期续存一键带入、开机静默检查临期存款、导出手机日历提醒（`.ics`） |
 | **三地利率与行情参考** | 内置 **内地银行挂牌与活钱货基利率表**（国有行/股份行/18 家城商行/微众网商）、**香港 18 家银行港币美元全存期利率与零售债**、**美国国债与核心 ETF 面板**（启动不自动联网，按需手动刷新） |
 | **实用算账小工具** | 内置「老存单提前取出转存盈亏测算」与「外币定存汇率保本安全线测算」；账本支持 `Ctrl` / `Shift` 多选行实时求和与「万元/亿元」中文辅助直读 |
-| **隐私锁与多重防丢** | 可选登录密码（PBKDF2 20 万次加盐哈希）+ 离开无操作自动锁屏 + 一键隐藏金额；支持退出自动滚动备份、U 盘异地双备份、CSV 导出及 `.mxenc` 密码加密备份 |
+| **隐私锁与多重防丢** | 可选登录密码 + 离开无操作自动锁屏 + 一键隐藏金额；支持退出自动滚动备份、U 盘异地双备份、CSV 导出及 `.mxenc` 密码加密备份 |
 
 ---
 
@@ -43,39 +43,8 @@
 
 ---
 
-## 三、隐私与免责声明
+## 三、隐私说明、版权与免责声明
 
-- **纯本地存储**：您的所有财务账目仅保存在本地 `data/moneyx.db` 文件中，软件不含任何云端账号体系或后台遥测上传。
-- **按需只读联网**：软件启动时不会自动发起网络请求；仅在您主动点击「更新汇率与净值」或行情页「实时刷新」按钮时，才会查询公开牌价与净值数据。
-- **数据参考声明**：软件内置及联网拉取的银行利率、基金净值、国债收益率与 ETF 价格仅供记账参考，实际执行利率与交易结算请以各金融机构官方公布为准，不构成任何投资建议。
-
----
-
-<details>
-<summary><b>点击展开：开发者从源码运行与自编译打包指南</b></summary>
-
-### 环境要求
-- Windows 10 / 11 (64-bit)
-- Python 3.11+
-
-### 安装依赖与启动
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-python main.py
-```
-
-### 运行单元测试与编译 EXE
-```powershell
-python -m unittest discover -s tests -p "test_*.py" -v
-pyinstaller --noconfirm --clean moneyX.spec
-```
-
-</details>
-
----
-
-## 开源协议
-
-本项目采用 [MIT License](LICENSE) 开源协议。
+- **纯本地隐私存储**：您的所有财务账目仅保存在本地 `data/moneyx.db` 中，本软件不含任何云端账号体系或后台数据上传；启动时不自动发起网络请求，仅在您主动点击汇率/净值/行情刷新按钮时查询公开行情数据。
+- **版权与使用许可**：Copyright © 2026 `woaixizao`. All Rights Reserved（保留所有权利）。本软件为个人免费软件（Freeware），仅供个人与家庭免费下载使用；未经开发者许可，**严禁对本软件进行反编译、篡改、植入第三方内容、二次打包或用于任何商业售卖用途**。
+- **免责声明**：本软件按「现状（AS IS）」免费提供。内置及联网获取的银行利率、基金净值、国债收益率与 ETF 价格仅供记账参考，实际执行利率与结算金额请以各金融机构官方公布为准，不构成任何投资建议。请妥善做好本地账本备份，开发者不对因软件使用、操作失误、设备故障或投资决策产生的任何直接或间接损失承担责任。
